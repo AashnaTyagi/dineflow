@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8f7f4;
+    color: #111816;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #0b1210;
+    color: #e6efea;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Clean, consistent emerald dark mode across shared surfaces */
+html.dark .bg-canvas {
+  background-color: #0b1210;
+}
+html.dark .bg-white,
+html.dark .bg-white\/95,
+html.dark .bg-white\/90,
+html.dark .bg-white\/85 {
+  background-color: #121c18 !important;
+}
+html.dark .bg-stone-50,
+html.dark .bg-stone-50\/80,
+html.dark .bg-stone-50\/70,
+html.dark .bg-stone-50\/50,
+html.dark .bg-stone-50\/40,
+html.dark .bg-stone-100 {
+  background-color: #182520 !important;
+}
+html.dark .border-stone-100,
+html.dark .border-stone-200,
+html.dark .border-stone-200\/90,
+html.dark .border-stone-200\/80,
+html.dark .border-stone-200\/70,
+html.dark .border-stone-200\/60,
+html.dark .border-stone-300 {
+  border-color: rgba(167, 243, 208, 0.14) !important;
+}
+html.dark .text-ink {
+  color: #edf5f0 !important;
+}
+html.dark .text-stone-700,
+html.dark .text-stone-600 {
+  color: #c2d2ca !important;
+}
+html.dark .text-stone-500,
+html.dark .text-stone-400 {
+  color: #8fa69b !important;
+}
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #16221d;
+  border-color: rgba(167, 243, 208, 0.18);
+  color: #edf5f0;
+}
+html.dark table thead {
+  background-color: #182520 !important;
+}
+html.dark .divide-stone-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(167, 243, 208, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(6, 78, 59, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 78, 59, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-dot-dark {
+  background-image: radial-gradient(rgba(167, 243, 208, 0.18) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2b4037;
+}
